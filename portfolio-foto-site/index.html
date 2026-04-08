@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Портфолио | Елена Волкова — Фотограф</title>
+    <meta name="description" content="Портфолио фотографа Елены Волковой. Свадебная, портретная и предметная съёмка. Индивидуальный подход.">
+    
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-circle"></div>
+    </div>
+
+    <!-- Navigation - Центрированное меню -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="#">EW</a>
+            </div>
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="active">Главная</a>
+                <a href="#gallery">Портфолио</a>
+                <a href="#about">Биография</a>
+                <a href="#contact">Контакты</a>
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section - Картинка слева, текст справа -->
+    <section id="home" class="hero">
+        <div class="hero-bg-wave"></div>
+        <div class="container hero-container">
+            <div class="hero-image">
+                <div class="hero-image-frame">
+                    <img src="images/gallery/elena.png" alt="Елена Волкова">
+                </div>
+                <div class="hero-exp-badge">
+                    <span class="exp-number">7+</span>
+                    <span class="exp-text">лет в фотографии</span>
+                </div>
+            </div>
+            <div class="hero-text">
+                <span class="hero-greeting">Привет, я</span>
+                <h1>Елена <span class="accent">Волкова</span></h1>
+                <p class="hero-subtitle">Фотограф & Визионер</p>
+                <p class="hero-description">Я превращаю обычные моменты в искусство. Моя камера — это инструмент, чтобы рассказать вашу уникальную историю через кадр.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn-primary">Забронировать съёмку</a>
+                    <a href="#gallery" class="btn-secondary">Смотреть работы</a>
+                </div>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                        <a href="#"><i class="fab fa-solid fa-star"></i></a>
+                    </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section - Вертикальные фильтры слева -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="gallery-header">
+                <span class="section-badge">Портфолио</span>
+                <h2>Избранные <span class="accent">работы</span></h2>
+                <p>Каждая фотография — это отражение эмоций и света</p>
+            </div>
+            <div class="gallery-wrapper">
+                <div class="gallery-filters-sidebar">
+                    <button class="filter-btn active" data-filter="all">Все проекты</button>
+                    <button class="filter-btn" data-filter="wedding">Свадьба</button>
+                    <button class="filter-btn" data-filter="portrait">Портрет</button>
+                    <button class="filter-btn" data-filter="fashion">Fashion</button>
+                    <button class="filter-btn" data-filter="interior">Интерьер</button>
+                </div>
+                <div class="gallery-grid" id="gallery-grid">
+                    <div class="gallery-loader">
+                        <div class="spinner"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-img" id="lightbox-img">
+        <div class="lightbox-caption" id="lightbox-caption"></div>
+        <button class="lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+        <button class="lightbox-next"><i class="fas fa-chevron-right"></i></button>
+    </div>
+
+    <!-- About Section - С цитатой и статистикой -->
+    <section id="about" class="about">
+        <div class="container about-container">
+            <div class="about-content">
+                <span class="section-badge">Биография</span>
+                <h2>Искусство <span class="accent">видеть</span> иначе</h2>
+                <div class="about-quote">
+                    <i class="fas fa-quote-left"></i>
+                    <p>Фотография — это не то, что вы видите, а то, что вы чувствуете.</p>
+                </div>
+                <p>Меня зовут Елена, и я занимаюсь фотографией более 7 лет. Начинала как свадебный фотограф, постепенно расширяя портфолио до fashion-съёмок и предметной фотографии. Мои работы публиковались в журналах Vogue Italia, ELLE и Harper's Bazaar.</p>
+                <p>Я верю, что каждый человек уникален, и моя задача — подчеркнуть эту уникальность через объектив. Работаю по всему миру, но базируюсь в Москве.</p>
+                <div class="about-stats">
+                    <div class="stat">
+                        <span class="stat-number">150+</span>
+                        <span class="stat-label">съёмок</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">25+</span>
+                        <span class="stat-label">городов</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">12</span>
+                        <span class="stat-label">публикаций</span>
+                    </div>
+                </div>
+                <div class="about-signature">
+                    <img src="https://www.pngmart.com/files/23/Signature-PNG-Pic.png" alt="Подпись">
+                </div>
+            </div>
+            <div class="about-image">
+                <div class="about-image-wrapper">
+                    <img src="images/gallery/elena.png" alt="Елена за работой">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section - Минималистичная форма -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-header">
+                <span class="section-badge">Связь</span>
+                <h2>Начнём <span class="accent">проект</span></h2>
+                <p>Расскажите о вашей идее, и я предложу лучшее решение</p>
+            </div>
+            <div class="contact-wrapper">
+                <form class="contact-form" id="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Ваше имя" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Email" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" placeholder="Тема съёмки">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="4" placeholder="Расскажите о вашей идее..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Отправить заявку</button>
+                    <p class="form-note">* Я свяжусь с вами в течение 24 часов</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">EW</div>
+                    <p>Фотография, которая вдохновляет</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="#home">Главная</a></li>
+                        <li><a href="#gallery">Портфолио</a></li>
+                        <li><a href="#about">Биография</a></li>
+                        <li><a href="#contact">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Соцсети</h4>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                        <a href="#"><i class="fab fa-solid fa-star"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Контакты</h4>
+                    <p>hello@volkova.com</p>
+                    <p>+7 (999) 456-78-90</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Елена Волкова. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to top -->
+    <button id="scroll-to-top" class="scroll-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
